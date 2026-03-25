@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      a[target="_blank"] {
+        color: red;
+      }
+
+      a[href$=".com"] {
+        background-color: lightblue;
+      }
+
+      a[href^="https://"]::after
+      {
+        content: url(./assets/image/link-45deg.svg);
+      }
+
+      /* 
+      ^ شروع شود
+      $ تمام شود
+      * در میان کل کلمه
+      
+      */
+      a[href^="#ref"] {
+        font-size: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Attribute Selector</h1>
+    <hr />
+    <a href="https://www.google.com" target="_blank">Google</a>
+    <br />
+    <a href="https://www.amazon.com" target="_blank">Amazon</a>
+    <br />
+    <a href="https://microsoft.com/about" target="_blank">About Microsoft</a>
+    <br />
+    <a href="../session2/about-us.html">About Us</a>
+
+    <a href="#ref1">[1]</a>
+    <a href="#ref2">[2]</a>
+    <a href="#ref3">[3]</a>
+    <a href="#ref4">[4]</a>
+  </body>
+</html>

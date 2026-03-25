@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/styles/main.css" />
+    <title>Document</title>
+    <style>
+      /* internal */
+
+      /* 
+      Syntax:
+      selector{
+        property: value;
+        property: value;
+      }
+      
+      */
+
+      /* body {
+        background-color: lightsalmon;
+      } */
+
+      p {
+        color: gray;
+        text-align: justify;
+      }
+
+      /* a {
+        color: red;
+      } */
+
+      /* id # */
+      #mona {
+        color: red;
+      }
+      #header {
+        background-color: lightgreen;
+      }
+
+      /* class . */
+      .female {
+        color: purple;
+      }
+      .male {
+        color: black;
+      }
+      .top25 {
+        background-color: lightgreen;
+      }
+      .married {
+        font-size: 2rem;
+      }
+      .nav {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="header">
+      <a class="nav" href="/">Home Page</a>
+      <a class="nav" href="/about-us.html">About Us</a>
+    </div>
+    <h1>CSS Cascading Style Sheets</h1>
+
+    <div style="background-color: skyblue">
+      <h1>Lorem, ipsum dolor.</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti
+        voluptatum voluptatem quos ducimus perspiciatis! Non, dignissimos
+        doloremque vero iusto, delectus magni ipsa cupiditate nulla voluptatem
+        aliquid tempore voluptatibus doloribus molestiae!
+      </p>
+    </div>
+
+    <ul>
+      <!-- inline -->
+      <!-- <li><a style="color: red" class="female" href="#mona">Ms.Mona</a></li> -->
+      <li><a class="female" href="#mona">Ms.Mona</a></li>
+      <li><a class="female top25" href="#fatemeh">Ms.Fatemeh</a></li>
+      <li><a class="male" href="#sajjad">Mr.Sajjad</a></li>
+      <li><a class="male" href="#sam">Mr.Sam</a></li>
+      <li><a class="male top25 married" href="#siamak">Mr.Siamak</a></li>
+      <li><a class="female top25 married" href="#darya">Ms.Darya</a></li>
+    </ul>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+/* external */
+
+a {
+  /* color: blue !important; */
+  /* background-color: lightgreen; */
+}
+
+/* class . */
+.female {
+  color: purple;
+}
+.male {
+  color: black;
+}
+.top25 {
+  background-color: lightgreen;
+}
+.married {
+  font-size: 2rem;
+}
+.nav {
+  color: red;
+}
+.active {
+  background-color: lightgreen;
+}

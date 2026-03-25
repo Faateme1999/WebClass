@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /*
+        position:   static;
+                    relative;
+                    fixed;
+                    sticky;
+                    absolute;
+
+        top:
+        left:
+        bottom:
+        right:
+
+        z-index:
+
+
+        */
+
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      .border {
+        border: 2px solid green;
+        margin: 5px;
+        padding: 5px;
+        background-color: white;
+      }
+      .static {
+        position: static;
+      }
+      .relative {
+        /* بسترسازی برای استفاده در absolute */
+        position: relative;
+        top: 30px;
+        left: 20px;
+
+        background-color: lightcoral;
+        /* z-index: 10001;*/
+      }
+      .fixed {
+        background-color: lightgreen;
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        padding: 10px;
+      }
+      .sticky {
+        position: sticky;
+        background-color: lightseagreen;
+        top: 0;
+        z-index: 1000;
+      }
+      .card {
+        position: relative;
+        border: 4px solid lightseagreen;
+        width: 250px;
+        height: 400px;
+      }
+      .card-head img {
+        width: 100%;
+      }
+      .card-body {
+        margin: 0 20px;
+      }
+      .card-discount {
+        position: absolute;
+        top: -10px;
+        right: 10px;
+        width: 70px;
+      }
+      .card-discount img {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="border static">This is a STATIC paragraph</p>
+    <p class="border sticky">This is a STICKY paragraph</p>
+    <p class="border static">This is a STATIC paragraph</p>
+    <p class="border static">This is a STATIC paragraph</p>
+    <p class="border relative">This is a RELATIVE paragraph</p>
+    <p class="border static">This is a STATIC paragraph</p>
+    <div class="card">
+      <div class="card-head">
+        <img src="../assets/image/pink-rose.webp" alt="" />
+      </div>
+
+      <div class="card-body">
+        <h3>Lorem, ipsum dolor.</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam dicta
+          quis recusandae eos doloremque optio!
+        </p>
+        <a href="#">140000</a>
+      </div>
+      <div class="border card-discount">
+        <img src="../assets/image/discount.png" alt="" />
+      </div>
+    </div>
+    <p class="border static">This is a STATIC paragraph</p>
+    <p class="fixed">This is a FIXED paragraph</p>
+
+    <p class="border">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, optio.
+      Tempore, eum delectus. Possimus provident accusantium molestiae omnis
+      minus sed quaerat deleniti culpa suscipit, placeat nobis eum quibusdam
+      sequi ex sunt? Laudantium inventore ab nobis dolor eligendi qui maxime
+      optio esse dignissimos voluptatum, sint nemo minima libero! Sint nam quia
+      necessitatibus at, reprehenderit repellat placeat fugit, minima temporibus
+      consectetur minus aliquid eum, voluptate exercitationem aliquam hic
+      eveniet ea facere enim nostrum omnis architecto qui! Doloribus harum sint
+      dolores, iste repellat voluptas repellendus asperiores animi nulla cumque
+      debitis soluta consectetur eius deleniti aperiam ab cum quis eaque sequi
+      quo reprehenderit quaerat rerum! Exercitationem placeat maxime praesentium
+      veritatis nam natus ipsum voluptates perspiciatis ullam eveniet ad iste
+      aliquid modi accusamus vitae nostrum officiis sequi, nobis autem ab beatae
+      quis? Perspiciatis officia eaque blanditiis illo sunt iusto, modi qui vel.
+      Molestiae mollitia corrupti incidunt iusto earum atque, natus nam pariatur
+      autem, doloremque, itaque aliquid possimus veniam at quae in aut ipsum
+      consequuntur. Ad dolores minima voluptatum veniam quos adipisci
+      aspernatur, ipsa labore neque officia quidem facilis harum vero officiis
+      magnam necessitatibus et fugit ea nesciunt corrupti. Eveniet amet
+      molestias labore. Quis alias ipsam, aliquid soluta inventore accusamus
+      magni eligendi cupiditate molestias explicabo cumque vitae voluptas id
+      saepe sequi. Veritatis minus, harum dolores illum, iure adipisci
+      inventore, iste reiciendis quis consequatur corporis ipsam optio
+      laboriosam ullam commodi minima explicabo hic vitae culpa eos similique.
+      Reprehenderit deleniti repudiandae nam doloremque quam minima, inventore
+      facere cupiditate aliquid harum eaque tempore expedita laborum earum eius
+      rerum iusto natus delectus, quo laboriosam quia! Amet saepe fugit atque
+      soluta quae ipsam totam illo, voluptatem repellat. Exercitationem velit
+      necessitatibus iusto quis aliquid, repellendus vero quibusdam sed error
+      ipsum voluptatum distinctio magni eos, pariatur minus laboriosam
+      voluptatem neque nisi dicta dolores temporibus consequuntur aliquam
+      soluta. Optio autem quos nam nisi sequi tempore mollitia, perspiciatis
+      quasi cumque corporis laboriosam asperiores est totam. Ipsam animi
+      veritatis, maxime molestiae ipsa libero commodi laborum aliquid excepturi
+      unde! Reprehenderit accusamus fugit eum vitae soluta mollitia laboriosam
+      vero ab nemo deserunt, voluptatum maiores veritatis consectetur
+      repellendus, fugiat aspernatur animi culpa quo eos alias eius dignissimos
+      sequi nam. Est dolores, eveniet tempora quos enim voluptates consequuntur
+      ea nostrum dolore in, tenetur repellendus, deserunt non facere debitis
+      voluptatibus saepe! Hic assumenda neque provident quos voluptatem ducimus
+      omnis totam sapiente placeat possimus culpa reprehenderit beatae dolor,
+      dolore voluptate, molestias eius veniam dolorum? Delectus quo repellat eos
+      illo autem totam dolor ea accusantium magnam amet perferendis odio placeat
+      quam voluptatibus dolore iure minima, possimus adipisci incidunt quos
+      praesentium aperiam consectetur rerum sit? Atque incidunt provident quod
+      veniam eligendi modi laudantium quisquam quos quae doloribus aperiam
+      aliquid nobis nulla, est nemo nisi magni sequi! Pariatur ipsum error rerum
+      animi ad eum sequi labore impedit cum iste illo, ex explicabo laboriosam
+      quod magni laudantium voluptatibus doloribus omnis asperiores officia!
+      Tenetur dolores ut nam magnam et, aliquid nulla voluptatem perferendis
+      dolore ex aliquam repudiandae. Possimus asperiores exercitationem saepe
+      voluptatum deleniti qui commodi minima cum maxime earum, quos explicabo
+      eum quas accusamus! Tenetur quis sed debitis magnam non consequatur,
+      quaerat recusandae ullam, repellat ipsam, sunt cum expedita dolorum
+      pariatur suscipit soluta officiis rem quam odio. Atque ipsam iure ullam
+      sint maxime fuga nesciunt eaque distinctio, temporibus doloribus ducimus,
+      minus praesentium perspiciatis nostrum quo repellat ab accusamus
+      consequatur ex cum maiores ratione. Eligendi tempora perferendis dolores
+      temporibus modi, iusto vel aliquam totam eius! Obcaecati distinctio nulla
+      unde eos. Vitae aliquam perferendis doloremque nemo, enim voluptates
+      accusamus? Aliquam, in? Cum ad accusantium porro. Officiis numquam sunt
+      expedita dicta, ex facilis repellendus distinctio soluta quae minima eaque
+      rem quam error repellat omnis obcaecati quod. Provident tempora delectus
+      nemo rerum, accusantium sunt minima quisquam ut eos autem. Corrupti
+      assumenda vero unde at doloremque provident natus velit dolor, cumque
+      magnam illo. Quia esse vitae sunt est quo laboriosam animi tempora at modi
+      quod. Numquam rerum deleniti unde vero dignissimos eos quod animi
+      cupiditate dolorem deserunt amet, nulla repellendus odit, quae tenetur
+      quibusdam voluptatem? Impedit, quia doloribus. Similique veritatis iste
+      omnis aliquam officia nostrum, enim ad neque distinctio repellendus
+      dolorem totam alias laudantium a iusto amet. Aspernatur dicta optio
+      nesciunt! Earum officia provident saepe laborum incidunt eveniet eum
+      architecto nam, debitis cum enim est maiores atque, pariatur veritatis
+      nobis perferendis velit. Sit, reiciendis blanditiis sunt molestiae
+      assumenda perferendis possimus distinctio porro optio veniam non, pariatur
+      repellat, sequi placeat suscipit quas inventore reprehenderit cupiditate
+      eos dignissimos est illo. Sed esse quibusdam alias mollitia, blanditiis,
+      nihil dolorem atque perferendis earum numquam sequi, placeat assumenda
+      officiis sapiente corrupti quia veniam sunt odit! Accusamus debitis
+      dolores labore quis! Natus pariatur rerum nesciunt. Repellat rem maxime
+      itaque dolores consequatur tenetur provident dolorum sint fuga ipsam.
+      Ullam placeat explicabo velit pariatur reprehenderit perspiciatis hic
+      accusantium aliquam ducimus rerum corporis, eos possimus, quibusdam vel
+      debitis dolor voluptates, mollitia temporibus a impedit autem voluptas? A
+      nobis labore, error sit repudiandae minima qui aliquid ducimus. Quas sunt
+      ipsa neque quia repudiandae? Quo voluptates possimus doloremque aperiam
+      odit atque omnis error repudiandae fugit suscipit incidunt ipsam
+      repellendus officiis nobis magni minima laborum porro asperiores esse
+      similique quod, rerum magnam quam facere. Quas rerum alias quae nemo
+      libero magni? Aliquam, mollitia quam eos doloremque similique deleniti,
+      animi cumque consequuntur natus, voluptate perspiciatis eum distinctio
+      incidunt reprehenderit quasi possimus nesciunt maiores vel placeat
+      ratione! Aliquam hic cupiditate illum temporibus! Molestias fugiat
+      quibusdam reprehenderit tempora libero? Quo enim hic quia corporis natus
+      quod blanditiis ullam iusto totam, maxime pariatur eius alias cumque a
+      voluptas. Odit laborum impedit delectus, expedita officia, voluptatem
+      commodi magni, earum nesciunt est laudantium ab nisi accusamus suscipit
+      dolorum beatae repellendus dicta. Facilis, et? Numquam quas fugiat
+      temporibus, reiciendis omnis itaque quae corporis optio veritatis pariatur
+      quis nihil odio debitis exercitationem natus sapiente iure at? Velit ex,
+      error, eligendi molestiae iure repellendus quisquam eum asperiores
+      recusandae, delectus aspernatur nemo distinctio unde dolorum repellat
+      deleniti esse aut suscipit. Ratione rem perferendis fugiat architecto,
+      laboriosam suscipit asperiores ad sint accusantium fugit voluptas, natus
+      minus, quia obcaecati animi culpa ea tempora deleniti! Ut voluptate, atque
+      nostrum cumque velit quisquam consequatur ipsa modi laborum? Cupiditate!
+    </p>
+  </body>
+</html>

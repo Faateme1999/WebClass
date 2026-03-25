@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .menu li {
+        float: left;
+        width: 100px;
+        height: 40px;
+        line-height: 40px;
+        list-style: none;
+        text-align: center;
+        background-color: black;
+      }
+      .menu li::after {
+        content: "";
+        display: block;
+        border-bottom: 5px solid red;
+        width: 0;
+        transition: 0.5s;
+        margin: 0 auto;
+      }
+      .menu li:hover::after {
+        width: 100%;
+      }
+      .menu li:hover {
+        background-color: green;
+      }
+      .menu li a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+      }
+      .menu ul {
+        display: none;
+      }
+      .menu li:hover ul {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <ul class="menu">
+      <li><a href="#">Home Page</a></li>
+      <li><a href="#">Contact Us</a></li>
+      <li><a href="#">About Us</a></li>
+      <li>
+        <a href="#">Blog</a>
+        <ul>
+          <li><a href="#">Post 01</a></li>
+          <li><a href="#">Post 02</a></li>
+          <li><a href="#">Post 03</a></li>
+          <li><a href="#">Post 04</a></li>
+        </ul>
+      </li>
+    </ul>
+  </body>
+</html>

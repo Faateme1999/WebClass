@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        width: 200px;
+        height: 200px;
+        background-color: brown;
+        margin: 0 auto;
+        transition: 0.5s;
+      }
+      div:hover {
+        /* transform: translate(0, 10px); */
+        /* transform: scale(1.1); */
+        /* transform: rotate(180deg); */
+        /* transform: scale() translate(); */
+        transform: skew(45deg);
+      }
+      span {
+        font-size: 5rem;
+        display: inline-block;
+        transition: 0.5s;
+      }
+      span:hover {
+        transform: rotate(90deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div></div>
+
+    <span>></span>
+  </body>
+</html>

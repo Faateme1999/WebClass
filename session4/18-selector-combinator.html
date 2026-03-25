@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .parent p {
+        color: blue;
+      }
+
+      .parent > p {
+        background-color: lightcoral;
+      }
+
+      .parent + p {
+        background-color: lightgreen;
+      }
+      .parent ~ p {
+        color: red;
+      }
+      p a {
+        color: red;
+      }
+
+      .parent div p {
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Combinator Selector انتخابگر ترکیبی</h1>
+    <hr />
+
+    <p>
+      Lorem ipsum dolor <a href="#">Lorem, ipsum dolor.</a> sit amet consectetur
+      adipisicing elit. Voluptatem, non quidem? Possimus ratione dolorem
+      assumenda, laboriosam architecto libero, placeat natus laudantium sit sint
+      delectus reiciendis? Dolore incidunt quis magni animi.
+    </p>
+    <div class="parent">
+      <p>Lorem ipsum dolor sit.</p>
+      <p>Quisquam in consectetur velit!</p>
+      <p>Autem corrupti accusantium earum.</p>
+      <div>
+        <p>Lorem, ipsum dolor.</p>
+        <p>Explicabo, id vero?</p>
+        <p>Suscipit, earum modi!</p>
+      </div>
+    </div>
+    <p>Lorem, ipsum dolor.</p>
+    <p>Consequuntur, recusandae. Minus.</p>
+    <p>Doloremque, ut pariatur.</p>
+
+    <a href="#">Lorem, ipsum dolor.</a>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      p::first-letter {
+        font-size: 2rem;
+        color: red;
+        font-weight: bolder;
+      }
+      p::before {
+        content: "Before";
+      }
+      p::after {
+        content: "AFTER";
+      }
+      h1:hover::after,
+      h2::after {
+        content: url(./assets/image/link-45deg.svg);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- https://www.w3schools.com/cssref/css_ref_pseudo_elements.php -->
+    <h1>Pseudo Element Selectors</h1>
+    <hr />
+    <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ab quis
+      consectetur assumenda, neque, incidunt nostrum a ipsa voluptates dicta
+      minus, reiciendis corrupti optio iure commodi veritatis omnis tenetur
+      quisquam. Ratione?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit nulla
+      itaque quisquam exercitationem a! Ipsa ullam, eius explicabo maxime
+      ducimus mollitia animi temporibus, nam ratione blanditiis sequi
+      perferendis commodi dignissimos.
+    </p>
+    <h1>Lorem, ipsum dolor.</h1>
+    <h2>Lorem, ipsum dolor.</h2>
+  </body>
+</html>

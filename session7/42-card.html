@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .card {
+        /* display: inline-block; */
+        float: left;
+        /* margin: 10px; */
+        position: relative;
+        border: 4px solid lightseagreen;
+        width: 250px;
+        height: 400px;
+        transition: 0.5s;
+      }
+      .card:hover {
+        transform: translate(0, 10px);
+      }
+
+      .card-head img {
+        width: 100%;
+        transition: 0.5s;
+      }
+      .card-head {
+        overflow: hidden;
+      }
+      .card-head:hover img {
+        transform: scale(1.1);
+      }
+      .card-body {
+        margin: 0 20px;
+      }
+      .card-discount {
+        position: absolute;
+        width: 70px;
+        top: 10px;
+        right: 10px;
+      }
+      .card-discount img {
+        width: 100%;
+      }
+      .card-body p {
+        display: -webkit-box;
+        height: 98px;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        line-height: 1.625;
+        padding: 10px;
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="card-head">
+        <img src="../assets/image/pink-rose.webp" alt="" />
+      </div>
+
+      <div class="card-body">
+        <h3>Lorem, ipsum dolor.</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam dicta
+          quis recusandae eos doloremque optio! Lorem ipsum dolor, sit amet
+          consectetur adipisicing elit. Repellendus distinctio rerum sequi
+          asperiores natus quae laborum voluptatem dolor! Quaerat accusamus a
+          laboriosam ad animi at! Tempora consequuntur repellendus ut voluptas!
+        </p>
+        <a href="#">140000</a>
+      </div>
+      <div class="card-discount">
+        <img src="../assets/image/discount.png" alt="" />
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <img src="../assets/image/pink-rose.webp" alt="" />
+      </div>
+
+      <div class="card-body">
+        <h3>Lorem, ipsum dolor.</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam dicta
+          quis recusandae eos doloremque optio!
+        </p>
+        <a href="#">140000</a>
+      </div>
+      <div class="card-discount">
+        <img src="../assets/image/discount.png" alt="" />
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <img src="../assets/image/pink-rose.webp" alt="" />
+      </div>
+
+      <div class="card-body">
+        <h3>Lorem, ipsum dolor.</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam dicta
+          quis recusandae eos doloremque optio!
+        </p>
+        <a href="#">140000</a>
+      </div>
+      <div class="card-discount">
+        <img src="../assets/image/discount.png" alt="" />
+      </div>
+    </div>
+  </body>
+</html>

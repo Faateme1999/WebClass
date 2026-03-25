@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        width: 25%;
+        background-color: black;
+        height: 100%;
+        position: fixed;
+        overflow: auto;
+      }
+      li a {
+        display: block;
+        color: white;
+        text-decoration: none;
+        padding: 8px 16px;
+      }
+      li a.active {
+        background-color: green;
+      }
+      li a:hover:not(.active) {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li><a href="#">Add Product</a></li>
+      <li><a class="active" href="#">Settings</a></li>
+      <li><a href="#">Manage Users</a></li>
+      <li><a href="#">Theme</a></li>
+    </ul>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Magni
+      consectetur fugiat voluptatibus a adipisci quis distinctio vitae
+      perspiciatis nostrum asperiores debitis vero, reiciendis esse maxime
+      tempora non accusamus officiis. Asperiores!
+    </p>
+  </body>
+</html>
