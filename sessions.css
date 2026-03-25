@@ -1,0 +1,43 @@
+body {
+  background-color: rgb(209, 209, 240);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  padding-top: 30px;
+}
+
+.container {
+  box-shadow: 1px 1px 100px rgb(118, 197, 224);
+  border-radius: 10px;
+  height: 100vh;
+  padding: 30px;
+  background-color: white;
+}
+
+/* boxshadow khande shavad k adad baraye chie */
+.session {
+  border: 1px solid rgb(248, 41, 196);
+  border-radius: 10px;
+  box-shadow: 1px 1px 100px rgb(241, 167, 210);
+  text-align: center;
+}
+
+ul {
+  list-style: square;
+}
+
+.topics:hover ul {
+  display: block;
+}
+
+.topics:hover .session {
+  background-color: rgb(207, 207, 247);
+}
+
+.details {
+  display: none;
+  border: 1px dotted darkgray;
+  border-radius: 10px;
+  box-shadow: 1px 1px 100px rgb(234, 178, 210);
+  direction: ltr;
+}
